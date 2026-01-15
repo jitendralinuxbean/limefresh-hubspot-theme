@@ -1,0 +1,15 @@
+# HubSpot
+.hs
+.hubspot
+hs-error.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Node (if ever used)
+node_modules/
